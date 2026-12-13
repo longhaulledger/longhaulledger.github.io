@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://longhaulledger.github.io/sitemap.xml
